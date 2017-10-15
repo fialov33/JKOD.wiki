@@ -1,1 +1,1 @@
-Welcome to the JKOD wiki!
+Vítejte na wiki firmy J.KOD!
